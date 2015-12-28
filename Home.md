@@ -222,6 +222,31 @@ $cost = $rajaongkir->get_cost(['city' => 152], ['country' => 108], 1400, 'pos');
  * --------------------------------------------------------------
  */
  $waybill = $rajaongkir->get_waybill('SOCAG00183235715', 'jne');
+
+/*
+ * --------------------------------------------------------------
+ * Get Errors
+ *
+ * @return array
+ * --------------------------------------------------------------
+ */
+if(! $cost)
+{
+   // Mendapatkan list errors
+   print_r($rajaongkir->get_errors());
+}
+
+/*
+ * --------------------------------------------------------------
+ * Get Response
+ * Response original dari proses CURL request RajaOngkir
+ * 
+ * @see    http://github.com/circlecreative/o2curl/wiki
+ * @param  string Response offset O2CURL
+ * @return mixed
+ * --------------------------------------------------------------
+ */
+$rajaongkir->get_response('header');
 ```
 
 Ide, Kritik dan Saran
