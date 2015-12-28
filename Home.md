@@ -241,7 +241,7 @@ Requirements
 
 Referensi
 ---------
-Untuk mengetahui lebih lanjut mengenai RajaOngkir API, lihat di Dokumentasi RajaOngkir.
+Untuk mengetahui lebih lanjut mengenai RajaOngkir API, lihat di [Dokumentasi RajaOngkir](http://rajaongkir.com/dokumentasi).
 
 [1]: http://steevenz.com
 [2]: http://steevenz.com/blog/rajaongkir-api
