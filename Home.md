@@ -264,7 +264,7 @@ $rajaongkir->set_api_key('API_KEY_ANDA');
 Set tipe akun RajaOngkir Key secara manual atau untuk melakukan overriding.
 
 ```php
-$rajaongkir->set_account_type(Rajaongkur::ACCOUNT_PRO);
+$rajaongkir->set_account_type(Rajaongkir::ACCOUNT_PRO);
 ```
 
 ### Get Courier List
