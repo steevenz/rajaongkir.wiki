@@ -323,3 +323,5 @@ Untuk mengetahui lebih lanjut mengenai RajaOngkir API, lihat di [Dokumentasi Raj
 [7]: https://packagist.org/packages/steevenz/rajaongkir
 [9]: https://getcomposer.org
 [10]: http://github.com/o2system/o2curl
+[11]: http://rajaongkir.com
+[12]: http://rajaongkir.com/dokumentasi
