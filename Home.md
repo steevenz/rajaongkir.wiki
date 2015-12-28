@@ -1,5 +1,12 @@
 # RajaOngkir
-Ini adalah Advanced RajaOngkir API PHP Class, yang berfungsi untuk melakukan request API RajaOngkir.
+[![Latest Stable Version](https://poser.pugx.org/steevenz/rajaongkir/v/stable)](https://packagist.org/packages/steevenz/rajaongkir) [![Total Downloads](https://poser.pugx.org/steevenz/rajaongkir/downloads)](https://packagist.org/packages/steevenz/rajaongkir) [![Latest Unstable Version](https://poser.pugx.org/steevenz/rajaongkir/v/unstable)](https://packagist.org/packages/steevenz/rajaongkir) [![License](https://poser.pugx.org/steevenz/rajaongkir/license)](https://packagist.org/packages/steevenz/rajaongkir)
+
+Ini adalah Advanced [RajaOngkir][11] API PHP Class, yang berfungsi untuk melakukan request API [RajaOngkir][11].
+
+Fitur
+-----
+- Support seluruh tipe akun RajaOngkir (Starter, Basic, Pro).
+- Support mendapatkan biaya ongkos kirim berdasarkan berat (gram) dan volume metrics (p x l x t - otomatis akan dikonversi ke satuan gram). 
 
 Instalasi
 ---------
@@ -26,17 +33,13 @@ use Steevenz\Rajaongkir;
  * @param string Account Type (lowercase)
  * --------------------------------------------------------------
  */
- // inisiasi untuk tipe starter
- $rajaongkir = new Rajaongkir();
-
- // setting api key secara manual
- $rajaongkir->set_api_key('API_KEY_ANDA');
-
- // setting tipe account secara manual
- $rajaongkir->set_account_type('pro');
+ $rajaongkir = new Rajaongkir('API_KEY_ANDA', Rajaongkir::ACCOUNT_STARTER);
  
- // inisiasi untuk tipe account basic / pro
- $rajaongkir = new Rajaongkir('API_KEY_ANDA', 'basic');
+ // inisiasi dengan config array
+ $config['api_key'] = 'API_KEY_ANDA';
+ $config['account_type'] = 'starter';
+ 
+ $rajaongkir = new Rajaongkir($config);
 
 /*
  * --------------------------------------------------------------
@@ -247,6 +250,49 @@ if(! $cost)
  * --------------------------------------------------------------
  */
 $rajaongkir->get_response('header');
+```
+
+## Class Reference
+### Set API Key
+Set API Key RajaOngkir secara manual atau untuk melakukan overriding.
+
+```php
+$rajaongkir->set_api_key('API_KEY_ANDA');
+```
+
+### Set Account Type
+Set tipe akun RajaOngkir Key secara manual atau untuk melakukan overriding.
+
+```php
+$rajaongkir->set_account_type(Rajaongkur::ACCOUNT_PRO);
+```
+
+### Get Courier List
+Mendapatkan seluruh daftar kurir yang didukung oleh tipe akun anda.
+
+```php
+$rajaongkir->get_courier_list();
+```
+
+### Get Currency
+Mendapatkan Currency USD (khusus untuk tipe akun basic & pro).
+
+```php
+$rajaongkir->get_currency();
+```
+
+### Get Errors
+Mendapatkan list error dari proses request API RajaOngkir.
+
+```php
+$rajaongkir->get_errors();
+```
+
+### Get Response
+Mendapatkan response original dari proses request API RajaOngkir.
+
+```php
+$rajaongkir->get_response();
 ```
 
 Ide, Kritik dan Saran
